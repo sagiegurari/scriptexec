@@ -18,7 +18,7 @@ The script output structure
 Builds the output structure.
 }
 \examples{
-output <- c('line 1', '\\n', 'line 2')
+output <- c('line 1', '\n', 'line 2')
 attr(output, 'status') <- 15
 script_output <- build_output(output)
 }

@@ -1,8 +1,11 @@
 # CHANGELOG
 
-## Master
+## 0.3.2 (2026-12-30)
 
 * Migrate build flows to github actions.
+* Modernize CI and test supported R releases on Linux, Windows and macOS.
+* Update package development dependencies and minimum supported R version.
+* Fix documentation links for CRAN checks.
 
 ## 0.3.1
 

@@ -4,8 +4,11 @@
 \alias{get_platform_value}
 \title{Returns the value based on the current platform.}
 \usage{
-get_platform_value(unix_value = c(), windows_value = c(),
-  force_windows = FALSE)
+get_platform_value(
+  unix_value = c(),
+  windows_value = c(),
+  force_windows = FALSE
+)
 }
 \arguments{
 \item{unix_value}{The unix platform value}

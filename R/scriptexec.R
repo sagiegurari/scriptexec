@@ -1,9 +1,7 @@
 #' scriptexec: Execute native scripts
 #'
 #' This package provides one main function: execute which executes the provided script and returns its output.
-#' @docType package
-#' @name scriptexec
-NULL
+"_PACKAGE"
 
 #' Returns true if windows, else false.
 #'

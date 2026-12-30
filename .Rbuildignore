@@ -10,8 +10,6 @@ cran-comments\.md
 ^docs
 LICENSE
 temp
-^packrat/
-^\.Rprofile$
 project.Rproj
 ^CRAN-RELEASE$
 ^scriptexec\.Rcheck$

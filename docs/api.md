@@ -9,16 +9,16 @@ Description: Run complex native scripts with a single command, similar to system
 License: Apache License 2.0
 URL: https://github.com/sagiegurari/scriptexec
 BugReports: https://github.com/sagiegurari/scriptexec/issues
-Depends: R (>= 3.2.3)
+Depends: R (>= 4.5.0)
 Encoding: UTF-8
-RoxygenNote: 6.1.1
-Suggests: knitr (>= 1.22),
-    testthat (>= 2.0.1),
-    lintr (>= 1.0.3),
-    formatR (>= 1.6),
-    devtools (>= 2.0.2),
-    roxygen2 (>= 6.1.1),
-    rmarkdown (>= 1.12),
+RoxygenNote: 7.3.1
+Suggests: knitr (>= 1.45),
+    testthat (>= 3.2.1),
+    lintr (>= 3.1.1),
+    formatR (>= 1.14),
+    devtools (>= 2.4.5),
+    roxygen2 (>= 7.3.1),
+    rmarkdown (>= 2.25),
     Rd2md (>= 0.0.2)
 VignetteBuilder: knitr
 ```
@@ -40,8 +40,15 @@ VignetteBuilder: knitr
 ## Usage
 
 ```r
-execute(script = "", args = c(), env = character(), wait = TRUE,
-  runner = NULL, print_commands = FALSE, get_runtime_script = FALSE)
+execute(
+  script = "",
+  args = c(),
+  env = character(),
+  wait = TRUE,
+  runner = NULL,
+  print_commands = FALSE,
+  get_runtime_script = FALSE
+)
 ```
 
 

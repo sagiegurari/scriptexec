@@ -1,14 +1,14 @@
 # scriptexec
 
-[![CRAN](https://img.shields.io/cran/v/scriptexec)](https://cran.r-project.org/package=scriptexec) [![GitHub release](https://img.shields.io/github/v/release/sagiegurari/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/releases) [![CI](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/scriptexec/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/scriptexec) [![License](https://img.shields.io/cran/l/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/blob/master/LICENSE) [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/scriptexec)](https://cran.r-project.org/package=scriptexec)
+[![CRAN](https://img.shields.io/cran/v/scriptexec)](https://cran.r-project.org/package=scriptexec) [![GitHub release](https://img.shields.io/github/v/release/sagiegurari/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/releases) [![CI](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/scriptexec/branch/master/graph/badge.svg)](https://app.codecov.io/gh/sagiegurari/scriptexec) [![License](https://img.shields.io/cran/l/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/blob/master/LICENSE) [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/scriptexec)](https://cran.r-project.org/package=scriptexec)
 > Run complex native scripts with a single command, similar to system commands.
 
 * [Overview](#overview)
 * [Usage](#usage)
 * [Installation](#installation)
-* [API Documentation](docs/api.md)
-* [Contributing](.github/CONTRIBUTING.md)
-* [Release History](NEWS.md)
+* [API Documentation](https://github.com/sagiegurari/scriptexec/blob/master/docs/api.md)
+* [Contributing](https://github.com/sagiegurari/scriptexec/blob/master/.github/CONTRIBUTING.md)
+* [Release History](https://github.com/sagiegurari/scriptexec/blob/master/NEWS.md)
 * [License](#license)
 
 <a name="overview"></a>
@@ -80,15 +80,15 @@ devtools::install_github("sagiegurari/scriptexec")
 ```
 
 ## API Documentation
-See full docs at: [API Docs](docs/api.md)
+See full docs at: [API Docs](https://github.com/sagiegurari/scriptexec/blob/master/docs/api.md)
 
 ## Contributing
-See [contributing guide](.github/CONTRIBUTING.md)
+See [contributing guide](https://github.com/sagiegurari/scriptexec/blob/master/.github/CONTRIBUTING.md)
 
 <a name="history"></a>
 ## Release History
 
-See [NEWS](NEWS.md)
+See [NEWS](https://github.com/sagiegurari/scriptexec/blob/master/NEWS.md)
 
 <a name="license"></a>
 ## License
