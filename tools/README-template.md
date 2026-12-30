@@ -1,7 +1,6 @@
 # {package.name}
 
-[![CRAN](https://img.shields.io/cran/v/{package.name})](https://cran.r-project.org/package={package.name}) [![GitHub release](https://img.shields.io/github/v/release/sagiegurari/{package.name}.svg)](https://github.com/sagiegurari/{package.name}/releases) [![CI](https://github.com/sagiegurari/{package.name}/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/{package.name}/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/{package.name}/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/{package.name})<br>
-[![License](https://img.shields.io/cran/l/{package.name}.svg)](https://github.com/sagiegurari/{package.name}/blob/master/LICENSE) [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/{package.name})](https://cran.r-project.org/package={package.name}) 
+[![CRAN](https://img.shields.io/cran/v/{package.name})](https://cran.r-project.org/package={package.name}) [![GitHub release](https://img.shields.io/github/v/release/sagiegurari/{package.name}.svg)](https://github.com/sagiegurari/{package.name}/releases) [![CI](https://github.com/sagiegurari/{package.name}/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/{package.name}/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/{package.name}/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/{package.name}) [![License](https://img.shields.io/cran/l/{package.name}.svg)](https://github.com/sagiegurari/{package.name}/blob/master/LICENSE) [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/{package.name})](https://cran.r-project.org/package={package.name})
 > {package.description}
 
 * [Overview](#overview)

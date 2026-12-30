@@ -1,7 +1,6 @@
 # scriptexec
 
-[![CRAN](https://img.shields.io/cran/v/scriptexec)](https://cran.r-project.org/package=scriptexec) [![GitHub release](https://img.shields.io/github/v/release/sagiegurari/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/releases) [![CI](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/scriptexec/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/scriptexec)<br>
-[![License](https://img.shields.io/cran/l/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/blob/master/LICENSE) [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/scriptexec)](https://cran.r-project.org/package=scriptexec) 
+[![CRAN](https://img.shields.io/cran/v/scriptexec)](https://cran.r-project.org/package=scriptexec) [![GitHub release](https://img.shields.io/github/v/release/sagiegurari/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/releases) [![CI](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/scriptexec/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/scriptexec/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/scriptexec) [![License](https://img.shields.io/cran/l/scriptexec.svg)](https://github.com/sagiegurari/scriptexec/blob/master/LICENSE) [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/scriptexec)](https://cran.r-project.org/package=scriptexec)
 > Run complex native scripts with a single command, similar to system commands.
 
 * [Overview](#overview)
