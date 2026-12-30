@@ -4,8 +4,13 @@
 \alias{modify_script}
 \title{Modifies the provided script text and ensures the script content is executed in the correct location.}
 \usage{
-modify_script(script, args = c(), env = character(),
-  print_commands = FALSE, is_windows_os = FALSE)
+modify_script(
+  script,
+  args = c(),
+  env = character(),
+  print_commands = FALSE,
+  is_windows_os = FALSE
+)
 }
 \arguments{
 \item{script}{The script text}

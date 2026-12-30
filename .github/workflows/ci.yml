@@ -37,4 +37,12 @@ jobs:
         with:
           extra-packages: any::rcmdcheck
           needs: check
+      - name: Verify generated README
+        run: |
+          Rscript tools/build.R readme
+          git diff --exit-code -- README.md
+        shell: bash
+      - name: Lint
+        run: if (length(lintr::lint_package()) > 0) stop("Lint failed")
+        shell: Rscript {0}
       - uses: r-lib/actions/check-r-package@v2

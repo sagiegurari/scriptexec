@@ -21,4 +21,7 @@ You can run the following command locally to ensure the build will pass:
 cd ./tools && ./build.sh
 ````
 
+To regenerate only the README after editing its template or example code, run
+`Rscript tools/build.R readme` from the repository root.
+
 * There are automatic unit tests as part of the library.<br>Any fix/enhancement must come with a set of tests to ensure it's working well.

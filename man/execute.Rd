@@ -6,8 +6,15 @@
 The stdout and stderr are captured and returned.
 In case of errors, the exit code will return in the status field.}
 \usage{
-execute(script = "", args = c(), env = character(), wait = TRUE,
-  runner = NULL, print_commands = FALSE, get_runtime_script = FALSE)
+execute(
+  script = "",
+  args = c(),
+  env = character(),
+  wait = TRUE,
+  runner = NULL,
+  print_commands = FALSE,
+  get_runtime_script = FALSE
+)
 }
 \arguments{
 \item{script}{The script text}
@@ -37,7 +44,7 @@ library('scriptexec')
 library('testthat')
 
 # execute script text
-output <- scriptexec::execute('echo command1\\necho command2')
+output <- scriptexec::execute('echo command1\necho command2')
 expect_equal(output$status, 0)
 expect_equal(grepl('command1', output$output), TRUE)
 expect_equal(grepl('command2', output$output), TRUE)

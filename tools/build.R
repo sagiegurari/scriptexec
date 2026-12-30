@@ -322,7 +322,7 @@ docs_flow <- c(setup_env, cleanup, load, generate_docs)
 dev_flow <- c(docs_flow, generate_test_code, format, test)
 default_flow <- c(dev_flow, lint, build)
 flows <- list(format = format_flow, dev = dev_flow, development = dev_flow,
-    docs = docs_flow, default = default_flow, windows = c(default_flow,
+    docs = docs_flow, readme = c(generate_readme), default = default_flow, windows = c(default_flow,
         check_win), release = c(default_flow, release))
 
 args <- commandArgs(trailingOnly = TRUE)
