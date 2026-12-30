@@ -6,9 +6,9 @@
 * [Overview](#overview)
 * [Usage](#usage)
 * [Installation](#installation)
-* [API Documentation](docs/api.md)
-* [Contributing](.github/CONTRIBUTING.md)
-* [Release History](NEWS.md)
+* [API Documentation](https://github.com/sagiegurari/{package.name}/blob/master/docs/api.md)
+* [Contributing](https://github.com/sagiegurari/{package.name}/blob/master/.github/CONTRIBUTING.md)
+* [Release History](https://github.com/sagiegurari/{package.name}/blob/master/NEWS.md)
 * [License](#license)
 
 <a name="overview"></a>
@@ -42,15 +42,15 @@ devtools::install_github("sagiegurari/{package.name}")
 ```
 
 ## API Documentation
-See full docs at: [API Docs](docs/api.md)
+See full docs at: [API Docs](https://github.com/sagiegurari/{package.name}/blob/master/docs/api.md)
 
 ## Contributing
-See [contributing guide](.github/CONTRIBUTING.md)
+See [contributing guide](https://github.com/sagiegurari/{package.name}/blob/master/.github/CONTRIBUTING.md)
 
 <a name="history"></a>
 ## Release History
 
-See [NEWS](NEWS.md)
+See [NEWS](https://github.com/sagiegurari/{package.name}/blob/master/NEWS.md)
 
 <a name="license"></a>
 ## License
