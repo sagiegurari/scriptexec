@@ -21,6 +21,9 @@ source-package check used a temporary copy with the R minimum lowered to
 incoming checks were disabled because the package repositories were
 unreachable. It reported 0 errors, 0 warnings and 1 note (unable to verify
 the current time). This is not a release check.
+The API markdown metadata was synchronized with DESCRIPTION, but the full
+Rd2md documentation generation could not be run locally; verify it with
+Rd2md installed before submission.
 
 ## Reverse dependencies
 

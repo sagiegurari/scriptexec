@@ -26,6 +26,7 @@ jobs:
           - {os: macOS-latest, r: 'release'}
     env:
       _R_CHECK_FORCE_SUGGESTS_: true
+      _R_CHECK_CRAN_INCOMING_: true
     steps:
       - uses: actions/checkout@v7
       - uses: r-lib/actions/setup-r@v2
