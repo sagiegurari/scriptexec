@@ -71,7 +71,11 @@ describe("execute", {
     })
 
     it("error during invocation", {
-        output <- scriptexec::execute("badcommand")
+        if (.Platform$OS.type == "windows") {
+            expect_warning(output <- scriptexec::execute("badcommand"), "status 1")
+        } else {
+            output <- scriptexec::execute("badcommand")
+        }
         expect_equal(output$status, 1)
     })
 

@@ -8,7 +8,8 @@ README links to repository files now use absolute URLs.
 ## Test environments
 
 The CI matrix is configured for R release and oldrel-1 on Linux, Windows and
-macOS, plus R 4.5 on Linux. These jobs have not yet produced results.
+macOS, plus R 4.5 on Linux. Incoming feasibility checks are disabled in CI
+because the package version has not yet been bumped from the CRAN release.
 
 Local regression testing used Ubuntu 24.04 and R 4.3.3, which is below the
 new minimum and therefore does not validate the supported matrix.
