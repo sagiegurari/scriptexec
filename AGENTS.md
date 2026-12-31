@@ -18,7 +18,7 @@ scriptexec — Run complex native scripts with a single command, similar to syst
 - Verify issue is real before fixing; comment fixed-in version and close fixed issues. Report before closing any PR.
 
 ## Release
-NEWS.md changelog, DESCRIPTION version bump by Sagie, submit tarball to CRAN, confirm email, then tag/release GitHub after acceptance.
+NEWS.md changelog. Version bump and CRAN submission are manual maintainer steps, not done in PRs or automation: the maintainer bumps `Version` in DESCRIPTION, builds the tarball with `R CMD build .`, checks it with `R CMD check --as-cran <tarball>`, submits the tarball at https://cran.r-project.org/submit.html and confirms via the email link; after CRAN acceptance, tag and create the GitHub release with the NEWS bullets.
 
 ## Repo specifics
 README generated from tools/README-template.md via tools/build.R — edit template. R >= 4.5.
